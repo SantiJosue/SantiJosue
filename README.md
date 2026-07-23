@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola 👋 Soy Santiago Fernández
+# Hola 👋 Soy Santiago Josué Fernández
 
 ### Frontend Developer | React • TypeScript
 
